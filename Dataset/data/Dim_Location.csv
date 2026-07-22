@@ -1,0 +1,71 @@
+location_id,city,state_or_region,country_id,is_remote_hub
+1,San Francisco,,1,0
+2,New York,,1,0
+3,Seattle,,1,0
+4,Austin,,1,0
+5,Boston,,1,0
+6,Chicago,,1,0
+7,Denver,,1,0
+8,Remote - United States,,1,1
+9,Toronto,,2,0
+10,Vancouver,,2,0
+11,Montreal,,2,0
+12,Remote - Canada,,2,1
+13,Mexico City,,3,0
+14,Guadalajara,,3,0
+15,Remote - Mexico,,3,1
+16,London,,4,0
+17,Manchester,,4,0
+18,Edinburgh,,4,0
+19,Remote - United Kingdom,,4,1
+20,Berlin,,5,0
+21,Munich,,5,0
+22,Hamburg,,5,0
+23,Remote - Germany,,5,1
+24,Paris,,6,0
+25,Lyon,,6,0
+26,Remote - France,,6,1
+27,Amsterdam,,7,0
+28,Remote - Netherlands,,7,1
+29,Dublin,,8,0
+30,Remote - Ireland,,8,1
+31,Zurich,,9,0
+32,Remote - Switzerland,,9,1
+33,Stockholm,,10,0
+34,Remote - Sweden,,10,1
+35,Madrid,,11,0
+36,Barcelona,,11,0
+37,Remote - Spain,,11,1
+38,Warsaw,,12,0
+39,Remote - Poland,,12,1
+40,Bengaluru,,13,0
+41,Hyderabad,,13,0
+42,Pune,,13,0
+43,Mumbai,,13,0
+44,Remote - India,,13,1
+45,Singapore,,14,0
+46,Remote - Singapore,,14,1
+47,Sydney,,15,0
+48,Melbourne,,15,0
+49,Remote - Australia,,15,1
+50,Tokyo,,16,0
+51,Remote - Japan,,16,1
+52,Shanghai,,17,0
+53,Shenzhen,,17,0
+54,Remote - China,,17,1
+55,Seoul,,18,0
+56,Remote - South Korea,,18,1
+57,Tel Aviv,,19,0
+58,Remote - Israel,,19,1
+59,Dubai,,20,0
+60,Remote - United Arab Emirates,,20,1
+61,Sao Paulo,,21,0
+62,Remote - Brazil,,21,1
+63,Buenos Aires,,22,0
+64,Remote - Argentina,,22,1
+65,Cape Town,,23,0
+66,Remote - South Africa,,23,1
+67,Lagos,,24,0
+68,Remote - Nigeria,,24,1
+69,Auckland,,25,0
+70,Remote - New Zealand,,25,1

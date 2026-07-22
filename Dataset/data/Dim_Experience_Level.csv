@@ -1,0 +1,6 @@
+experience_level_id,experience_level_name,min_years_experience,sort_order
+1,Entry,0,1
+2,Mid,3,2
+3,Senior,5,3
+4,Lead,8,4
+5,Executive,12,5

@@ -1,0 +1,16 @@
+role_id,role_name,role_family
+1,Machine Learning Engineer,Engineering
+2,Data Scientist,Analytics
+3,Data Analyst,Analytics
+4,Data Engineer,Engineering
+5,MLOps Engineer,Engineering
+6,AI Research Scientist,Research
+7,Computer Vision Engineer,Engineering
+8,NLP Engineer,Engineering
+9,AI Product Manager,Product
+10,Business Intelligence Analyst,Analytics
+11,AI Ethics & Policy Specialist,Governance
+12,Prompt Engineer,Engineering
+13,Analytics Engineer,Engineering
+14,Applied Scientist,Research
+15,AI Solutions Architect,Engineering

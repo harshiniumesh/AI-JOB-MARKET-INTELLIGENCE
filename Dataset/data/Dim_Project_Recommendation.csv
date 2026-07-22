@@ -1,0 +1,41 @@
+project_id,project_title,related_skill_id,difficulty_level,estimated_hours,project_type
+1,Deploy a Model as a REST API,36,Intermediate,40,MLOps
+2,End-to-End MLOps Pipeline with CI/CD,27,Intermediate,60,MLOps
+3,Recommender System from Scratch,49,Intermediate,60,Modeling
+4,Explainable AI Report for a Credit Model,47,Beginner,15,Governance
+5,Sentiment Analysis on Social Media Streams,20,Intermediate,5,NLP
+6,Sentiment Analysis on Social Media Streams,33,Beginner,10,NLP
+7,Recommender System from Scratch,31,Beginner,60,Modeling
+8,End-to-End MLOps Pipeline with CI/CD,23,Advanced,15,MLOps
+9,End-to-End MLOps Pipeline with CI/CD,49,Intermediate,30,MLOps
+10,Customer Churn Prediction Dashboard,52,Intermediate,60,Analytics
+11,Deploy a Model as a REST API,50,Advanced,30,MLOps
+12,Recommender System from Scratch,42,Advanced,5,Modeling
+13,Sentiment Analysis on Social Media Streams,60,Advanced,60,NLP
+14,Data Pipeline with Airflow + dbt,18,Beginner,10,Data Engineering
+15,Image Classification with Transfer Learning,45,Intermediate,15,Computer Vision
+16,Build a RAG-based Chatbot #16,1,Beginner,60,Generative AI
+17,Fine-Tune an LLM for Domain Q&A #17,37,Advanced,20,Generative AI
+18,End-to-End MLOps Pipeline with CI/CD #18,10,Advanced,40,MLOps
+19,Build a Real-Time Fraud Detection Model #19,6,Advanced,30,Modeling
+20,Customer Churn Prediction Dashboard #20,25,Intermediate,20,Analytics
+21,Build a RAG-based Chatbot #21,11,Intermediate,15,Generative AI
+22,Data Pipeline with Airflow + dbt #22,21,Advanced,30,Data Engineering
+23,End-to-End MLOps Pipeline with CI/CD #23,57,Beginner,10,MLOps
+24,Fine-Tune an LLM for Domain Q&A #24,49,Advanced,5,Generative AI
+25,Recommender System from Scratch #25,6,Intermediate,20,Modeling
+26,Recommender System from Scratch #26,28,Intermediate,30,Modeling
+27,A/B Testing Framework for Product Experiments #27,27,Intermediate,10,Analytics
+28,Interactive Power BI Sales Dashboard #28,33,Beginner,15,Analytics
+29,Time Series Forecasting for Demand Planning #29,8,Intermediate,40,Modeling
+30,Recommender System from Scratch #30,38,Intermediate,30,Modeling
+31,Recommender System from Scratch #31,20,Beginner,10,Modeling
+32,Time Series Forecasting for Demand Planning #32,39,Beginner,5,Modeling
+33,Customer Churn Prediction Dashboard #33,20,Beginner,60,Analytics
+34,Fine-Tune an LLM for Domain Q&A #34,49,Intermediate,15,Generative AI
+35,Build a RAG-based Chatbot #35,8,Beginner,20,Generative AI
+36,Data Pipeline with Airflow + dbt #36,28,Beginner,10,Data Engineering
+37,Time Series Forecasting for Demand Planning #37,35,Advanced,10,Modeling
+38,Deploy a Model as a REST API #38,36,Advanced,60,MLOps
+39,Build a RAG-based Chatbot #39,5,Intermediate,60,Generative AI
+40,Data Pipeline with Airflow + dbt #40,3,Intermediate,5,Data Engineering

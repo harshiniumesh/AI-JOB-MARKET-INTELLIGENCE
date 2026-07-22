@@ -1,0 +1,26 @@
+country_id,country_name,region_group,country_code
+1,United States,North America,US
+2,Canada,North America,CA
+3,Mexico,North America,MX
+4,United Kingdom,Europe,GB
+5,Germany,Europe,DE
+6,France,Europe,FR
+7,Netherlands,Europe,NL
+8,Ireland,Europe,IE
+9,Switzerland,Europe,CH
+10,Sweden,Europe,SE
+11,Spain,Europe,ES
+12,Poland,Europe,PL
+13,India,APAC,IN
+14,Singapore,APAC,SG
+15,Australia,APAC,AU
+16,Japan,APAC,JP
+17,China,APAC,CN
+18,South Korea,APAC,KR
+19,Israel,Middle East,IL
+20,United Arab Emirates,Middle East,AE
+21,Brazil,South America,BR
+22,Argentina,South America,AR
+23,South Africa,Africa,ZA
+24,Nigeria,Africa,NG
+25,New Zealand,APAC,NZ

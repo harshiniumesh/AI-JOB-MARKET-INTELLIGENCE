@@ -1,0 +1,21 @@
+certification_id,certification_name,issuing_organization,related_skill_id
+1,AWS Certified Machine Learning – Specialty,Amazon Web Services,17
+2,Google Cloud Professional ML Engineer,Google,19
+3,Microsoft Certified: Azure AI Engineer Associate,Microsoft,18
+4,TensorFlow Developer Certificate,Google,8
+5,Databricks Certified Machine Learning Associate,Databricks,21
+6,Certified Analytics Professional (CAP),INFORMS,41
+7,Deep Learning Specialization,DeepLearning.AI,35
+8,NLP Specialization,DeepLearning.AI,36
+9,Tableau Desktop Specialist,Salesforce/Tableau,31
+10,Microsoft Certified: Power BI Data Analyst Associate,Microsoft,32
+11,SnowPro Core Certification,Snowflake,20
+12,Certified Kubernetes Administrator (CKA),CNCF,28
+13,HashiCorp Certified: Terraform Associate,HashiCorp,34
+14,dbt Analytics Engineering Certification,dbt Labs,15
+15,MLOps Specialization,DeepLearning.AI,58
+16,Generative AI with LLMs,DeepLearning.AI,40
+17,Certified Scrum Product Owner (CSPO),Scrum Alliance,55
+18,SAS Certified Data Scientist,SAS Institute,41
+19,Certified Information Systems Security Professional (CISSP),ISC2,59
+20,Google Data Analytics Professional Certificate,Google,46

@@ -1,0 +1,61 @@
+skill_id,skill_name,skill_category
+1,Python,Language
+2,R,Language
+3,SQL,Language
+4,Java,Language
+5,Scala,Language
+6,Julia,Language
+7,PyTorch,Framework
+8,TensorFlow,Framework
+9,Keras,Framework
+10,scikit-learn,Framework
+11,Hugging Face Transformers,Framework
+12,LangChain,Framework
+13,Spark,Framework
+14,Airflow,Framework
+15,dbt,Framework
+16,Kubeflow,Framework
+17,AWS,Cloud
+18,Azure,Cloud
+19,Google Cloud Platform,Cloud
+20,Snowflake,Cloud
+21,Databricks,Cloud
+22,PostgreSQL,Database
+23,MongoDB,Database
+24,Redis,Database
+25,Elasticsearch,Database
+26,Vector Databases,Database
+27,Docker,Tool
+28,Kubernetes,Tool
+29,Git,Tool
+30,MLflow,Tool
+31,Tableau,Tool
+32,Power BI,Tool
+33,Jupyter,Tool
+34,Terraform,Tool
+35,Deep Learning,Concept
+36,Natural Language Processing,Concept
+37,Computer Vision,Concept
+38,Reinforcement Learning,Concept
+39,Generative AI,Concept
+40,Large Language Models,Concept
+41,Statistical Modeling,Concept
+42,A/B Testing,Concept
+43,Time Series Analysis,Concept
+44,Feature Engineering,Concept
+45,Model Deployment,Concept
+46,Data Visualization,Concept
+47,ETL Pipeline Design,Concept
+48,Distributed Computing,Concept
+49,Communication,Soft Skill
+50,Stakeholder Management,Soft Skill
+51,Technical Writing,Soft Skill
+52,Cross-functional Collaboration,Soft Skill
+53,Problem Solving,Soft Skill
+54,Mentorship,Soft Skill
+55,Project Management,Soft Skill
+56,Business Acumen,Soft Skill
+57,Prompt Engineering,Concept
+58,MLOps,Concept
+59,Data Governance,Concept
+60,Model Explainability (XAI),Concept

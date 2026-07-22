@@ -1,0 +1,61 @@
+skill_id,avg_learning_time_weeks,difficulty_level,demand_trend,avg_salary_premium_usd,primary_resource_type
+1,5,Intermediate,Rising Fast,9684,Bootcamp
+2,7,Intermediate,Stable,11766,Certification Program
+3,14,Advanced,Declining,16989,Interactive Tutorial
+4,1,Beginner,Rising Fast,10416,Official Documentation
+5,7,Intermediate,Declining,4293,University Program
+6,3,Beginner,Declining,2507,Bootcamp
+7,12,Advanced,Rising,15112,Official Documentation
+8,4,Beginner,Rising,6900,Official Documentation
+9,4,Beginner,Stable,8891,University Program
+10,10,Advanced,Rising Fast,9322,University Program
+11,1,Beginner,Stable,16245,Bootcamp
+12,5,Intermediate,Rising Fast,12323,Interactive Tutorial
+13,4,Beginner,Stable,15969,Bootcamp
+14,4,Beginner,Stable,4494,Official Documentation
+15,6,Intermediate,Rising,10674,Online Course
+16,18,Advanced,Rising,1265,Interactive Tutorial
+17,20,Advanced,Stable,2607,Interactive Tutorial
+18,10,Intermediate,Declining,10378,Official Documentation
+19,6,Intermediate,Rising Fast,7230,Interactive Tutorial
+20,2,Beginner,Stable,2291,Bootcamp
+21,8,Advanced,Rising,5306,Online Course
+22,13,Advanced,Stable,6755,Official Documentation
+23,3,Beginner,Rising,9930,Official Documentation
+24,4,Beginner,Declining,10671,Certification Program
+25,20,Advanced,Rising Fast,3467,Official Documentation
+26,11,Advanced,Stable,14022,Interactive Tutorial
+27,10,Intermediate,Rising,9665,Interactive Tutorial
+28,3,Beginner,Stable,9590,Interactive Tutorial
+29,9,Intermediate,Declining,4550,Certification Program
+30,1,Beginner,Stable,11748,Interactive Tutorial
+31,1,Beginner,Stable,16213,Certification Program
+32,7,Intermediate,Rising Fast,2485,Online Course
+33,7,Intermediate,Rising Fast,8693,Interactive Tutorial
+34,4,Beginner,Rising,14733,Interactive Tutorial
+35,5,Intermediate,Stable,4244,University Program
+36,6,Intermediate,Rising Fast,13141,Official Documentation
+37,5,Intermediate,Stable,4255,Certification Program
+38,9,Intermediate,Rising,14046,Bootcamp
+39,1,Beginner,Declining,15900,Online Course
+40,9,Intermediate,Stable,1699,Online Course
+41,11,Advanced,Declining,7724,Online Course
+42,16,Advanced,Rising Fast,8076,Official Documentation
+43,5,Intermediate,Stable,1092,Bootcamp
+44,10,Advanced,Declining,9213,Official Documentation
+45,1,Beginner,Rising Fast,12738,Official Documentation
+46,4,Intermediate,Rising Fast,2717,Official Documentation
+47,8,Intermediate,Rising Fast,3082,University Program
+48,6,Intermediate,Rising,4573,University Program
+49,8,Intermediate,Rising Fast,10883,University Program
+50,4,Intermediate,Rising Fast,16695,University Program
+51,4,Intermediate,Rising,15534,Online Course
+52,13,Advanced,Stable,3152,Official Documentation
+53,3,Beginner,Rising,10663,University Program
+54,7,Intermediate,Rising Fast,4749,Certification Program
+55,10,Intermediate,Rising,8045,University Program
+56,5,Intermediate,Rising,15860,University Program
+57,4,Intermediate,Rising,11240,Certification Program
+58,2,Beginner,Stable,16540,Online Course
+59,1,Beginner,Rising Fast,4164,Certification Program
+60,10,Intermediate,Rising Fast,2965,Interactive Tutorial
