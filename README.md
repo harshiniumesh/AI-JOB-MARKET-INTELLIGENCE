@@ -20,30 +20,22 @@ This multi-page interactive Power BI dashboard provides a data-driven view of th
 ## 📊 Visual Assets & Dashboard Pages
 
 ### 1. AI Job Market Intelligence (Executive Overview)
-Focuses on macro-level hiring trends, global distribution, salary metrics across experience levels, and industry demand.
-
-![AI Job Market Intelligence](Executive%20Overview.png)
+![AI Job Market Intelligence](assests/Executive%20Overview.png)
 
 ---
 
 ### 2. AI Skills Intelligence Dashboard
-Analyzes demand for key technical competencies (e.g., PyTorch, Azure, Julia), tool frameworks, salary premiums, and skill coverage metrics.
-
-![AI Skills Intelligence Dashboard](Skills%20Intelligence.png)
+![AI Skills Intelligence Dashboard](assests/Skills%20Intelligence.png)
 
 ---
 
 ### 3. AI Career Roadmap & Learning Intelligence
-Provides guidance for professional upskilling, featuring a learning funnel, estimated resource commitments, recommended projects, and difficulty-based salary premiums.
-
-![AI Career Roadmap & Learning Intelligence](Career%20Roadmap.png)
+![AI Career Roadmap & Learning Intelligence](assests/Career%20Roadmap.png)
 
 ---
 
 ### 4. AI Recruitment & Company Insights (Hiring Analytics)
-Drives talent acquisition insights using Key Influencers and Decomposition Trees to identify main drivers behind salary caps, time-to-fill, and application volumes.
-
-![AI Recruitment & Company Insights](Hiring%20Analytics.png)
+![AI Recruitment & Company Insights](assests/Hiring%20Analytics.png)
 
 ---
 
